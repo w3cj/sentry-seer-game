@@ -1,0 +1,16 @@
+{
+  "name": "tmx-layer-merger",
+  "version": "1.0.0",
+  "description": "A tool to merge layers in TMX files",
+  "main": "merge_layers.js",
+  "scripts": {
+    "start": "node merge_layers.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["tmx", "tiled", "layers", "merge"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "xmldom": "^0.6.0"
+  }
+}
